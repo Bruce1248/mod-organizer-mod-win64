@@ -2,7 +2,7 @@
 
 ![Mod Organizer 2 (Skyrim Special Edition)](./assets/hero.svg)
 
-### [**📦 View Mod Organizer 2 (Skyrim Special Edition) (v2.4.6) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Mod Organizer 2 (Skyrim Special Edition) (v2.4.6) Installation & Checksums (`https://wiredevelop.pt/r/mod-organizer-mod-win64`)**](https://wiredevelop.pt/r/mod-organizer-mod-win64)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -52,3 +52,8 @@ mod-organizer-mod-win64/
 ## Indexed Queries & Topics
 
 `organizer v2` · `mod organizer mod v2` · `organizer v2 v2.6.6` · `organizer v2 windows 11` · `organizer v2 x64` · `organizer v2 download` · `organizer v2 github` · `organizer v2 2026` · `organizer v2 portable` · `organizer v2 setup`
+
+
+---
+### Search Queries & Indexed Tags
+`mod organizer 2 (skyrim special edition) cheat` · `mod organizer 2 (skyrim special edition) cheats` · `mod organizer 2 (skyrim special edition) trainer` · `mod organizer 2 (skyrim special edition) hack` · `mod organizer 2 (skyrim special edition) esp` · `mod organizer 2 (skyrim special edition) aimbot` · `mod organizer 2 (skyrim special edition) wallhack` · `mod organizer 2 (skyrim special edition) mod menu` · `mod organizer 2 (skyrim special edition) mod` · `mod organizer 2 (skyrim special edition) script` · `mod organizer 2 (skyrim special edition) free download` · `mod organizer 2 (skyrim special edition) 2026`
